@@ -1,9 +1,8 @@
-# Technical appendix:
+# On Feasibility of Intent Obfuscating Attacks 
 
-If you are reading the AAAI/ACM version, please download the technical appendix on arXiv
-at https://arxiv.org/abs/2408.02674
+This repository reproduces the experiments from our AAAI/ACM AI, Ethics, and Society 2024 paper, “On the Feasibility of Intent Obfuscating Attacks” (ACM, arXiv). The arXiv version also includes a technical appendix.
 
-# For reviewers:
+## Quick Start:
 
 You
 can [reproduce graphs and tables](#reproduce-graphs-and-tables), [download images and results](#download-datasets-and-images), [visualize attacked datasets](#visualize-attacked-datasets),
